@@ -1,0 +1,8 @@
+vn/yourorg/worker/server/dao/WorkerDao.class
+vn/yourorg/worker/server/ServerMain.class
+vn/yourorg/worker/common/model/Worker.class
+vn/yourorg/worker/server/service/impl/WorkerServiceImpl.class
+vn/yourorg/worker/common/service/WorkerService.class
+vn/yourorg/worker/common/model/Province.class
+vn/yourorg/worker/client/ClientMain.class
+vn/yourorg/worker/server/dao/ProvinceDao.class
